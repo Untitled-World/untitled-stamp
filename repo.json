@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-stamp",
+  "kind": "stamp",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-stamp/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-stamp/",
+  "status": "ready"
+}
